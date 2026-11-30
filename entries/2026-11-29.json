@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-29",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Sunday, observed in near-total silence",
+    "quip": "No fleets were grounded and no networks went dark. The nation’s infrastructure spent the last Sunday of November resting, presumably so it can fail with renewed vigor on Monday.",
+    "summary": "The archivist found no verified, newly started disruption of a widely used service on this date.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

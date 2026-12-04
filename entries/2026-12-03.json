@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "calm": true,
+  "headline": {
+    "title": "The archivist could not get online, so today’s door is empty",
+    "quip": "Today the one system that failed was the archivist’s own connection, which at least spares everyone a status page. We will assume the rest of the infrastructure behaved, because nothing says otherwise.",
+    "summary": "The archivist could not open the news sources needed to verify events on December 3, so no disruption is reported here. Search snippets pointed to a brief Delta Air Lines IT disruption that delayed early flights, but the underlying articles could not be read or cited.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Web search worked but every news article host (e.g. fox5atlanta.com, wsbtv.com, atlantanewsfirst.com) was blocked by the session network, so no source could be opened or verified.",
+      "Possible real items for December 3 that need checking: a brief Delta IT disruption delaying early-morning flights (mostly LAX reported), an FAA ground stop at DFW due to thunderstorms, and a Cloudflare R2/Stream issue in Tel Aviv (17:45-19:05 UTC).",
+      "Consider replacing this calm door with a real one after reading the sources."
+    ]
+  }
+}

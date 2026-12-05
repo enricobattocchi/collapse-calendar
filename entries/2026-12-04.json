@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "calm": true,
+  "headline": {
+    "title": "The archivist is offline, and for once it isn’t the cloud’s fault",
+    "quip": "Today’s door was meant to hold a full report, but the archivist couldn’t reach its sources. It is taking the outage personally, and filing no complaint with any status page.",
+    "summary": "The archivist could not open the sources needed to verify events for this date, so no disruption is reported here. Search results pointed to a nationwide strike in Italy, but it could not be confirmed against the cited sources.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Source pages could not be opened (network access to the news hosts failed), so nothing could be verified.",
+      "Search snippets suggest a nationwide general strike in Italy on December 4 affecting flights, rail and metro; consider replacing this calm door with a verified entry."
+    ]
+  }
+}

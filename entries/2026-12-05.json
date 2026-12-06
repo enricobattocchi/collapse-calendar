@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-05",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Saturday, with the status pages standing down",
+    "quip": "The archivist searched the usual wreckage and found it tidy. Somewhere an on-call engineer is staring at a silent pager, trying to decide whether this is peace or a very patient trap.",
+    "summary": "The archivist found no verified, newly started disruption of a widely used service on this date.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

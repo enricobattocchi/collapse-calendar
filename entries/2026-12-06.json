@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Sunday, with the archivist temporarily out of reach",
+    "quip": "The archivist could not open the day’s sources, so today’s door reports only silence, which is at least the one outage nobody has to apologize for.",
+    "summary": "The archivist found search snippets about a brief substation outage in Halifax, Nova Scotia, but could not open the cited articles, so nothing could be verified. No disruption is reported here.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Source pages (CBC, nacionale.com) could not be opened because the hosts are blocked in the session's network settings, so the verification bar could not be met.",
+      "Search snippets suggest a possible candidate: a Kempt Road substation fault on December 6 cut power to about 14,000 Nova Scotia Power customers on the Halifax peninsula, with power restored around 7 p.m. AST. Unverified; the owner may want to replace this calm door with it after checking sources."
+    ]
+  }
+}

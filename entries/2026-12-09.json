@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Wednesday, with the outage trackers murmuring to themselves",
+    "quip": "A few crowd-sourced graphs twitched, but no operator confessed to anything. The archivist will not award a disaster on the strength of a squiggle.",
+    "summary": "The archivist found no verified, newly started disruption of a widely used service on this date.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

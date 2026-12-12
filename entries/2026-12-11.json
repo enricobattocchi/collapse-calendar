@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Friday, with nothing confirmed and nothing denied",
+    "quip": "The archivist found rumblings but no two sources willing to swear to them, which is the closest thing to a clean bill of health this beat ever issues. Somewhere, a status page is holding its breath.",
+    "summary": "No disruption met the archive’s verification bar for December 11. Scattered reports of delays and planned maintenance windows turned up, but none could be confirmed by two independent reputable sources or an official statement, so none was recorded.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

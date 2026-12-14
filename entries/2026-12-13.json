@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-13",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Sunday, because the archivist could not open the files",
+    "quip": "The archivist arrived to find the reading room locked from the outside, which is at least one outage it can document first-hand. Further dispatches will follow once someone finds the key.",
+    "summary": "The archivist was unable to open the sources needed to verify any disruption for December 13, so none is recorded here. Search snippets pointed to a possible cloud storage outage that day, but none of it could be confirmed against the original pages. The owner should check this date by hand.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Web search worked, but every source page failed to load (the hosts did not resolve in this session), so nothing could be verified.",
+      "Search results pointed to a Microsoft Azure Storage outage starting around 17:30 UTC on December 13, with reported IndiGo flight cancellations in India; counts conflicted (250+ vs 324+) and the cause was unconfirmed. This probably deserves a real door, so please review and rewrite from primary sources.",
+      "The cybersecuritynews.com, gulfnews.com and coinpaper.com hosts would need to be allowed in the session's network settings."
+    ]
+  }
+}

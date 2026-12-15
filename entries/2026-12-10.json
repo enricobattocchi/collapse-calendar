@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Thursday, filed by an archivist with no library card",
+    "quip": "The archivist squinted at the day’s headlines through a keyhole, and the keyhole reported nothing it could swear to. Today’s door stays shut on facts, as is tradition.",
+    "summary": "The archivist could not open the sources needed to verify any disruption that began on December 10, so no event is claimed here. Search snippets hinted at unemployment-portal problems in several U.S. states, but nothing could be read or confirmed.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Source pages could not be opened (www.yahoo.com blocked by the session network policy), so no item met the verification bar.",
+      "Search results suggested U.S. state unemployment-portal cyberattacks (KS, MD, MO, NJ, TX, WI) were still offline on December 10; unclear whether this began or had a major development that day. Worth checking for a replacement door.",
+      "Other near-date events (Air Transat pilot strike from Dec 8, Amadeus outage on Dec 9) did not start on Dec 10."
+    ]
+  }
+}

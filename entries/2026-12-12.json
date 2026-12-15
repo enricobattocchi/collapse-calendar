@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-12",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Saturday, with the archivist unable to leave the building",
+    "quip": "Search snippets whispered of a sign-in hiccup, but the archivist could not open a single page to check. Without a source in hand, the only thing officially out of service today is the archivist.",
+    "summary": "No disruption could be verified for this date. The archivist's web access was limited and cited pages could not be opened, so nothing is reported as fact.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Web page fetches failed (hosts not resolvable in this session), so no source could be read and verified.",
+      "Search results mentioned a Microsoft 365 desktop sign-in incident (OP1589375) on December 12 that may deserve a real door; it was not included because the verification bar could not be met."
+    ]
+  }
+}

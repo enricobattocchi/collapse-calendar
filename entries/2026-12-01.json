@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Tuesday, as far as the archivist could see",
+    "quip": "The archivist’s own connection to the sources went dark today, which is the closest this site will come to experiencing the news firsthand. Whatever failed on December 1 will have to fail again for the record.",
+    "summary": "No disruption could be verified for this date. The archivist could not open the source pages needed to confirm any reports, so this door records nothing beyond that.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "The archivist could not open source pages (fetches failed with network errors), so no event could be verified.",
+      "Search results mentioned a possible ChatGPT outage on December 1 (two incidents, per Tom’s Guide and Yahoo live blogs), but neither page could be opened; consider replacing this calm door with a verified entry."
+    ]
+  }
+}

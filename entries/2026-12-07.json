@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Monday, as far as the archivist could read",
+    "quip": "The archivist’s reading glasses were confiscated by a firewall today, so the record shows a calm Monday. Anything that failed did so unobserved, which is also how most infrastructure prefers it.",
+    "summary": "The archivist could not open the news pages needed to verify any disruption that began on December 7, so no item is included. Search results pointed to wind-storm power outages in the Northeast, but none could be confirmed against the pages themselves.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Source pages could not be opened (network access blocked), so nothing was verified.",
+      "Search snippets suggest a December 7 wind storm cut power to tens of thousands of customers in NY, NJ, PA and Maine (NYSEG, JCP&L, PPL, Central Hudson, CMP); consider writing a real door from it after checking sources and for any deaths."
+    ]
+  }
+}

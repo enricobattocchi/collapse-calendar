@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-14",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Monday, with the pagers politely silent",
+    "quip": "The week began without a single confirmed catastrophe, an irregularity the archivist is treating with the suspicion it deserves. Somewhere, a Monday-morning deploy is still warming up.",
+    "summary": "No disruption met the archive’s verification bar for December 14. Searches turned up only planned maintenance and undated or older reports, and none could be confirmed by two independent reputable sources or an official statement, so none was recorded.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

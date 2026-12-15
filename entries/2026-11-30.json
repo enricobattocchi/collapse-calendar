@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Monday, with several unread status pages",
+    "quip": "Cyber Monday arrived on schedule, and so did the usual spike of people asking whether their payment app was down. The archivist could not open a single page to find out, which is its own kind of outage.",
+    "summary": "The archivist found no verified disruption that began on November 30. Search results pointed to reports of Apple Cash transfer problems and a ChatGPT disruption, but the archivist could not open the cited pages to verify them, so neither is included.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Web fetches failed (gvwire.com, nacionale.com and ibtimes.com.au did not resolve), so candidate items could not be verified.",
+      "Unverified candidates for November 30: an Apple Cash problem that Apple reportedly acknowledged from 4 p.m. PT, and a ChatGPT outage with 2,000+ Downdetector reports. Consider replacing this calm door if you can confirm them."
+    ]
+  }
+}

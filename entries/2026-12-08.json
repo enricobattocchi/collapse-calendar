@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-08",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Tuesday, as far as the archivist can verify",
+    "quip": "The archivist’s sources were unreachable today, so the official record shows a calm day. The infrastructure is welcome to dispute this, as it usually does.",
+    "summary": "The archivist was offline for this date: the web pages it needed could not be opened, so nothing could be verified. No disruption is reported here.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Web search worked but source pages could not be opened (hosts failed to resolve), so the verification bar was not met for any item.",
+      "Search results suggested an Apple App Store/Music outage and a Bell/Telus outage in Ontario and Manitoba on December 8; neither was verified, so a calm door was written. Consider replacing it with a verified entry."
+    ]
+  }
+}

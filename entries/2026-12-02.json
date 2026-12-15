@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Wednesday, give or take a login screen",
+    "quip": "Nothing the archivist could confirm twice went dark today. The status pages are presumably holding their breath until someone else checks.",
+    "summary": "No disruption could be verified against the archive’s standard for December 2. Several user-report spikes on outage trackers were found, but none could be confirmed with two independent sources or an official statement.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Searches found only unverified Downdetector-style spikes for December 2 (Keeper, Webex, Wells Fargo online banking, ChatGPT/Codex) and none met the two-source or official-source bar, so a calm door was written.",
+      "The owner may want to check whether the Wells Fargo or ChatGPT disruptions deserve a real door."
+    ]
+  }
+}

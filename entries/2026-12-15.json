@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-15",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Tuesday, with the dashboards unusually well behaved",
+    "quip": "The archivist combed the wreckage and found only older wreckage, neatly labeled. Somewhere, a status page is wondering why nobody has called.",
+    "summary": "No disruption met the archive’s verification bar for December 15. Searches turned up only older incidents and planned maintenance notices, and none could be confirmed by two independent reputable sources or an official statement, so none was recorded.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

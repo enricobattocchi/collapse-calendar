@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-16",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Wednesday, with the archivist squinting at an empty horizon",
+    "quip": "The archivist went looking for a catastrophe and returned with a receipt for nothing. Somewhere, a load balancer is enjoying an unsupervised afternoon.",
+    "summary": "No disruption for December 16 could be confirmed by two independent reputable sources or an official statement, so none was recorded. Searches returned only older incidents, and the search index may not fully cover this date.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": true, "reasons": ["Web searches returned no results dated December 16 and the search tool said its index may not cover the date, so a real disruption may have been missed."] }
+}

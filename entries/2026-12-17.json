@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Thursday, because the archivist could not reach the archives",
+    "quip": "The archivist was offline today, which is the one outage nobody can blame on the cloud. The pagers may have rung; the archivist simply couldn’t pick up.",
+    "summary": "The archivist could not open the pages needed to verify any disruption for December 17. Search results pointed to a Microsoft 365 sign-in problem in Europe, but its sources could not be opened and checked, so nothing is recorded as fact. The date is flagged for the owner’s review.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Source pages could not be opened (hosts blocked by the session's network policy), so the verification bar could not be met for any item.",
+      "Search snippets suggest a Microsoft 365 sign-in degradation in Europe (incident MO1596765) on December 17; the owner may want to research and replace this calm door with a real one.",
+      "Reports conflicted on whether the Microsoft incident had been fully resolved."
+    ]
+  }
+}

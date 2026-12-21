@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-20",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Sunday, with the infrastructure holding its breath",
+    "quip": "The archivist searched the whole day and found no disruption that two sources would vouch for. Somewhere, a holiday code freeze is working exactly as designed, and nobody trusts it.",
+    "summary": "No verified disruption of a widely used service was found for this date. The archivist looked for outages, transport stoppages, power failures and cyberattacks and found nothing that met the two-source bar.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

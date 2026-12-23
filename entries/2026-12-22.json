@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-22",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Tuesday, with the holiday freeze holding for now",
+    "quip": "The archivist went looking for a pre-holiday meltdown and found only maintenance windows and last year’s news. Somewhere, a change freeze is being observed by exactly the people who wrote the exception form.",
+    "summary": "No verified disruption of a widely used service was found for this date. Searches for outages, flight cancellations, power failures and cyberattacks turned up only events from other years and nothing that met the two-source bar.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

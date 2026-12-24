@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Wednesday, with the archivist locked out of the archives",
+    "quip": "The archivist went looking for a pre-Christmas meltdown and couldn’t open a single source to confirm one. A day with no verified disruption is a gift; a day with no verification at all is just a different kind of outage.",
+    "summary": "No disruption could be verified for December 23. Web search returned only thin, partly undated results, and the pages the archivist tried to open could not be reached from its network, so nothing met the two-source bar. Nothing is reported here.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Source pages could not be opened (hosts failed to resolve), so no claim could be verified.",
+      "Search hinted at possible storm-related flight cancellations and power outages around December 22–23 and an Xbox outage on December 22, but none were confirmed with two sources; a human may want to check whether a real door exists for this date."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-24",
+  "calm": true,
+  "headline": {
+    "title": "A Christmas Eve door, with the archivist locked out of the archive",
+    "quip": "Search results hinted at a busy Christmas Eve, but the archivist could not open a single source to check. Even the record of the collapse is down for the holidays.",
+    "summary": "No disruption could be verified for this date. Search results mentioned possible email, music-streaming and local power problems, but the archivist could not open any of the pages to confirm them, so nothing is reported as fact.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "The archivist could not open any source pages (web fetches failed with network errors), so no item met the verification bar.",
+      "Search snippets pointed to a Yahoo Mail/AOL Mail outage, a Spotify disruption and a Southern California Edison transformer failure in Downey on December 24; consider replacing this calm door with a verified one."
+    ]
+  }
+}

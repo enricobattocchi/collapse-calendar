@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-25",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Christmas Day, with the pagers granted the day off",
+    "quip": "The archivist searched Christmas Day for a meltdown and found nothing two sources would vouch for. Somewhere, an on-call engineer is opening presents with one eye on the phone and the other on the status page.",
+    "summary": "No verified disruption of a widely used service was found for December 25. Searches for outages, flight cancellations, power failures and cyberattacks turned up only events from other dates and storm coverage outside the archive’s scope, and nothing that met the two-source bar.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

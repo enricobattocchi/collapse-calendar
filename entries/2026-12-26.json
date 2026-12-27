@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Boxing Day, with the archivist unable to open the evidence",
+    "quip": "The archivist went looking for a day-after-Christmas meltdown and came back with search snippets and a locked reading room. Somewhere, a status page is either green or lying, and today nobody can tell.",
+    "summary": "No disruption could be verified for December 26. A search turned up a single unconfirmed aggregator report of a ChatGPT outage that day, but the cited pages could not be opened to check it, so nothing is included here as fact.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": {
+    "needed": true,
+    "reasons": [
+      "Sources could not be opened: bgr.com and status.openai.com failed to resolve in the session's network.",
+      "A possible ChatGPT outage on December 26 was reported by only one aggregator, and a BGR article may be from a different year, so it did not meet the verification bar.",
+      "Consider replacing this calm door with a verified ChatGPT outage entry after checking OpenAI's status page."
+    ]
+  }
+}

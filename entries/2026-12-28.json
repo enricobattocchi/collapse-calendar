@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-28",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Monday, with the year’s last stretch idling in neutral",
+    "quip": "The archivist searched the Monday before New Year’s Eve for a meltdown and found only weather-delay leftovers from earlier days. Somewhere, a dashboard is green, and everyone is too superstitious to say so out loud.",
+    "summary": "No verified disruption of a widely used service was found for December 28. Searches for outages, flight cancellations, power failures, strikes and cyberattacks turned up only events from other dates and nothing that met the two-source bar.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

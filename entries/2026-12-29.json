@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-29",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Tuesday, with the year’s final week running on autopilot",
+    "quip": "The archivist searched the Tuesday before New Year’s Eve for a meltdown and found only tracker pages that nobody had confirmed. Somewhere, a year-end report is being drafted under the heading “Lessons Learned,” and the heading is carrying the whole section.",
+    "summary": "No verified disruption of a widely used service was found for December 29. Searches for outages, flight cancellations, power failures, strikes and cyberattacks turned up only unconfirmed outage-tracker entries and incidents that began on earlier dates, and nothing that met the two-source bar.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

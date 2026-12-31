@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-30",
+  "calm": true,
+  "headline": {
+    "title": "A quiet Wednesday, with the year’s penultimate day tiptoeing past the pagers",
+    "quip": "The archivist searched the day before New Year’s Eve for a meltdown and found only incidents that began on earlier dates. Somewhere, a team is promising to ship nothing until January, a pledge that has outlasted every other pledge this year.",
+    "summary": "No verified disruption of a widely used service was found for December 30. Searches for outages, flight cancellations, power failures, strikes and cyberattacks turned up only events from earlier dates and nothing that met the two-source bar.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

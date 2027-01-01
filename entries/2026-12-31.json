@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-31",
+  "calm": true,
+  "headline": {
+    "title": "A quiet New Year’s Eve, with the servers holding out until midnight",
+    "quip": "The archivist combed the last day of the year for a final meltdown and came back with nothing confirmed. Somewhere, a change freeze is being observed with the solemnity of a religious holiday, and with roughly the same success rate as a resolution.",
+    "summary": "No verified disruption of a widely used service was found for December 31. Searches for outages, flight cancellations, power failures, strikes and cyberattacks turned up only incidents from earlier dates, including the late-December storm outages, and nothing that met the two-source bar.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}

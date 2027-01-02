@@ -1,0 +1,14 @@
+{
+  "date": "2027-01-01",
+  "calm": true,
+  "headline": {
+    "title": "A quiet New Year’s Day, with the calendar rolling over without incident",
+    "quip": "The archivist searched the first day of the year for a meltdown and found nothing two sources would vouch for. Somewhere, a date field built in 2009 is quietly accepting the new year, and nobody has thanked it.",
+    "summary": "No verified disruption of a widely used service was found for January 1. Searches for outages, flight cancellations, power failures, strikes and cyberattacks turned up only scheduled maintenance for later in January and storm disruption from Christmas week, and nothing that met the two-source bar.",
+    "categories": ["meta"],
+    "region": "Global",
+    "sources": []
+  },
+  "also": [],
+  "review": { "needed": false, "reasons": [] }
+}
